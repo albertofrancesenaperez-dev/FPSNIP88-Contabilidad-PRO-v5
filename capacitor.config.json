@@ -1,0 +1,11 @@
+{
+  "appId": "com.fpsnip88.contabilidadpro",
+  "appName": "FPSNIP88 Contabilidad PRO",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": false,
+    "allowNavigation": []
+  },
+  "plugins": {}
+}
